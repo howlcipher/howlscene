@@ -14,7 +14,6 @@ The root `.howlproject` marker identifies the canonical HowlScene plan.
 The development preview journal and [experiment acceptance criteria](docs/experiment/acceptance.md)
 remain in this repository.
 
-
 ## Current scope
 
 | Capability                                                           | Status                                                                            |
